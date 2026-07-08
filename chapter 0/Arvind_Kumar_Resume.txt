@@ -1,0 +1,57 @@
+ARVIND KUMAR
+Email: arvindgkc6@gmail.com | Phone: +91-8881742061
+LinkedIn: linkedin.com/in/arvindrao06
+GitHub: github.com/arvindrao06
+
+PROFESSIONAL SUMMARY
+Full Stack Developer and AI Engineer with experience building web applications, data analytics solutions, and AI-driven systems. Skilled in React.js, Node.js, Express.js, MongoDB, Python, Power BI, and Tableau.
+
+EDUCATION
+2025 - BCA (Data Science), Shri Ramswaroop Memorial University
+2022 - Class XII, Kendriya Vidyalaya (CBSE Board), Memorial University, Lucknow, UP
+2020 - Class X, Kendriya Vidyalaya (CBSE Board)
+
+EXPERIENCE
+EagleCortex Private Limited
+Associate Software Engineer | March 2026 - Present
+- Working on web application development and product-based software solutions.
+- Developing and maintaining web applications using React.js, Node.js, Express.js, and MongoDB.
+- Building REST APIs and connecting frontend applications with backend services.
+- Handling database operations, data storage, and CRUD workflows using MongoDB.
+- Contributing to UI improvements, bug fixing, testing, and feature implementation.
+- Collaborating with team members to understand project requirements and deliver functional software solutions.
+- Gained practical experience in software development workflow, API integration, debugging, and deployment basics.
+- Data Analytics and Visualization Intern: focused on analyzing datasets and creating interactive dashboards.
+- Generative AI Intern: developed and deployed AI-driven applications to solve real-world problems.
+
+PROJECTS
+Sales Data Analysis and Reporting for a Retail Chain
+- Analyzed sales trends, customer behavior, and product performance using Python, SQL, Excel, Power BI, and Tableau.
+Sales Dashboard Using Power BI
+- Built interactive dashboards with data modeling, DAX calculations, and user-friendly visual reports.
+Student Recognition System by Face Recognition
+- Developed a Python-based system for student recognition and efficient university operations.
+
+TECHNICAL SKILLS
+- Web Development: HTML5, CSS3, JavaScript, React.js, responsive design
+- Backend & APIs: Node.js, Express.js, REST API design, JSON integration
+- Databases: MongoDB, SQL, data modeling
+- Data & AI: Python, NumPy, Pandas, Matplotlib, Scikit-learn, Power BI, Tableau
+- Tools & Collaboration: Git, GitHub, VS Code, PyCharm, Jupyter Notebook, Agile workflows
+
+CERTIFICATIONS
+- Data Science Methodology by IBM
+- Machine Learning with Python by IBM
+- Data Analysis by IBM
+- Python For Data Analytics by L&T EduTech
+- Statistical Technique for Data Driven Decision Making by L&T EduTech
+- Data Analytics and Visualization Job Simulation by Accenture
+- Data Science with Python by Simplilearn
+- Power BI by Great Learning
+- Artificial Intelligence Analyst by IBM
+- Business Intelligence by IBM
+- Data Analytics Using Excel by Great Learning
+- C Language by Great Learning
+
+ACCOMPLISHMENTS
+- Secured 3rd place in the State-Level Basketball Championship (2018)
